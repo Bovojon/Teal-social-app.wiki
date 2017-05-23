@@ -1,1 +1,0 @@
-Teal the Social App
