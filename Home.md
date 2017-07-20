@@ -10,7 +10,7 @@ Teal is a web application that was built with Ruby on Rails, PostgreSQL, HTML, C
 * When you go onto the site, you will see a sign up form. After signing up, you will be taken to the update profile form that has to be completed before you can go onto the home page. 
 * On the home page, you can easily find a place to write a post. You can also attach a picture to your normal post using the button next to “Create Event” while the “Create Event” button will take you to a specific page to name the event as well as set the time before posting it.
 
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vSl0_gjyub-fMzWSnQOOywMDVgL1kQjQkoXFaM09W_xPhhwbBGKqnHc1N-2aJN8M4EXd_cKRZ2Iymp5/pub?embedded=true"></iframe>
+![](https://docs.google.com/document/d/e/2PACX-1vSl0_gjyub-fMzWSnQOOywMDVgL1kQjQkoXFaM09W_xPhhwbBGKqnHc1N-2aJN8M4EXd_cKRZ2Iymp5/pub)
 
 * Below the “Make a Post” field, you can see all your activities as well as activities of people whom you follow.
 * On the left of the home page, you can see your profile picture as well as your information. We chose to make the information always visible as we wanted to remind the user to always keep their information updated. 
